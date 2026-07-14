@@ -117,14 +117,14 @@ def buildFileData(version: int, headerVersion: int, blocks: list[FileBlock]) -> 
 		if block.dataProcessed == False:
 			usingExistingData = False
 			if block.type == "kv3" or block.type == "kv3v4":
-				blockUUID: UUID = block.data.format
+				blockUUID: UUID = block.data.format.version
 				blockData = buildKVBlock(block.data, blockUUID, blockHeaderInfo, 4, visualName=block.name)
 			elif block.type == "kv3v3":
-				blockUUID: UUID = block.data.format
+				blockUUID: UUID = block.data.format.version
 				blockData = buildKVBlock(block.data, blockUUID, blockHeaderInfo, 3, visualName=block.name)
 			elif block.type == "vkv3":
 				usingExistingData = True
-				blockUUID: UUID = block.data.format
+				blockUUID: UUID = block.data.format.version
 				blockData = buildKVBlock(block.data, blockUUID, blockHeaderInfo, 1, visualName=block.name)
 			elif block.type == "text":
 				blockData = buildTextBlock(block.data, blockHeaderInfo, visualName=block.name)
@@ -567,7 +567,7 @@ def readRERLTextFile(content: str) -> list[tuple[int, str]]:
 
 def readBytesFromFile(file: Path | str, type: str) -> bytes:
 	try:
-		fileData = None
+		fileData: bytes = None
 		if type.startswith("kv3") or type == "vkv3":
 			fileData = kv3.read(file)
 		elif type == "text":
