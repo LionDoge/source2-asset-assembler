@@ -22,16 +22,16 @@ wheels = [
 
 [[package]]
 name = "keyvalues3"
-version = "0.6"
+version = "0.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lz4" },
     { name = "parsimonious" },
     { name = "zstandard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/b3/e4812da31fb551782f38ae7c338193d1e8126df63cc3b3720e7519d34a86/keyvalues3-0.6.tar.gz", hash = "sha256:859e4e19c55535ada8abc868a486f7c524dd0d2ce8432f6cf225ce31d7f04f32", size = 122044, upload-time = "2026-05-06T14:43:19.046Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/a6/86913066d1a994fefb51bbac703d3e1d02d9339c5450e3eb359fa7d41ead/keyvalues3-0.7.tar.gz", hash = "sha256:e1dfbd6c46b7a815fc5a6c749e1a680b7148edb8e7c8c18a4b98ee394f43e91b", size = 122048, upload-time = "2026-06-22T10:06:22.566Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/c7/f4722caf332b8d3a46333e575567a3cb5bf1c0eb596452caeda008f7d7cc/keyvalues3-0.6-py3-none-any.whl", hash = "sha256:1331d67c723d11d8890a0ba748008a254b21e91c24aeaf8cb0d7479ac727c1c7", size = 23646, upload-time = "2026-05-06T14:43:18.029Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/f9/68b09b36596c99e51b3aa35539df5dcc24c57552dee63bf6c0def8865b0b/keyvalues3-0.7-py3-none-any.whl", hash = "sha256:56d6e49ab76244f56eda10c2fc454dc6d67a2647122961c5ee1ecd709f1076b9", size = 23670, upload-time = "2026-06-22T10:06:21.495Z" },
 ]
 
 [[package]]
@@ -231,7 +231,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "keyvalues3", specifier = "==0.6" }]
+requires-dist = [{ name = "keyvalues3", specifier = "==0.7" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest", specifier = ">=9.1.1" }]

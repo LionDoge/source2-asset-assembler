@@ -7,7 +7,7 @@ description = "Tool to assemble various Source 2 assets manually "
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "keyvalues3==0.6",
+    "keyvalues3==0.7",
 ]
 
 [project.scripts]
